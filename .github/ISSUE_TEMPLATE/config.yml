@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download HAMR
+    url: https://github.com/CorruptedVariant/hamr-releases/releases
+    about: The latest HAMR installer.
+  - name: Download HAMR Mods
+    url: https://github.com/CorruptedVariant/sf-mod-manager-releases/releases
+    about: The players' app for Valheim mods.
